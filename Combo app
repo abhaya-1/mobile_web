@@ -1,0 +1,15 @@
+combo-app/
+├─ backend/
+│  ├─ package.json
+│  ├─ index.js
+│  ├─ routes/
+│  │  ├─ auth.js
+│  │  ├─ posts.js
+│  │  └─ upload.js
+│  └─ sockets.js
+├─ mobile/   (Expo)
+│  ├─ package.json
+│  └─ App.js
+└─ web/      (Next.js or CRA)
+   ├─ package.json
+   └─ src/
